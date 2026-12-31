@@ -1,0 +1,57 @@
+[
+  {
+    "model": "custom_logistic_regression",
+    "model_file": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_logistic_regression\\model.joblib",
+    "serialized_inference_model_bytes": 5365,
+    "peak_rss_bytes_sampled": 5817974784,
+    "final_fit_seconds": 119.38361790000272,
+    "training_scope": "Supervised all candidate weeks0..8",
+    "measurement_source_sha256": "eeafee8d2d14f2c9dc902a0571a8f8826f863e16aeb0a186287d6d54cb634236",
+    "cv_source": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_logistic_regression\\cv.json",
+    "scope_caveat": "Native/fit/run instrumentation differs; not a controlled speed benchmark; no timing scopes added together"
+  },
+  {
+    "model": "custom_histogram_gbdt",
+    "model_file": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_histogram_gbdt\\model.txt",
+    "serialized_inference_model_bytes": 363633,
+    "peak_rss_bytes_sampled": 5112406016,
+    "final_fit_seconds": 1647.9239385999972,
+    "training_scope": "Supervised all candidate weeks0..8",
+    "measurement_source_sha256": "319400131fea7fce743f7d088c41f269c9d5597032125e71ef667285419084c9",
+    "cv_source": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_histogram_gbdt\\cv.json",
+    "scope_caveat": "Native/fit/run instrumentation differs; not a controlled speed benchmark; no timing scopes added together"
+  },
+  {
+    "model": "custom_lambdarank",
+    "model_file": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_lambdarank\\model.txt",
+    "serialized_inference_model_bytes": 148515,
+    "peak_rss_bytes_sampled": 4802682880,
+    "final_fit_seconds": 349.8289960999973,
+    "training_scope": "Supervised all candidate weeks0..8",
+    "measurement_source_sha256": "b435c8382daadbeb63bc1e3ac8f7a9d3b63bd78d047f5359ed7038d90ea86700",
+    "cv_source": "outputs\\notebook03\\from_scratch\\runs\\generation-5ca6d82365aa423687e3ed0acf0cbc2a\\custom_lambdarank\\cv.json",
+    "scope_caveat": "Native/fit/run instrumentation differs; not a controlled speed benchmark; no timing scopes added together"
+  },
+  {
+    "model": "custom_gd_mf",
+    "model_file": "outputs\\notebook04\\from_scratch\\runs\\generation-0fd38c8c08684989890eddd9ac83a117\\custom_gd_mf\\holdout_model\\manifest.json",
+    "serialized_inference_model_bytes": 23640608,
+    "peak_rss_bytes_sampled": 1885040640,
+    "final_fit_seconds": 29.698087100012344,
+    "training_scope": "Full pre-cutoff historical unique anchors plus1 frozen proxy per anchor",
+    "measurement_source_sha256": "8aad4366c05c4f38e29c7dfbbd6a02c9a4c8990ac7f6dbc2819519f4f4287a9b",
+    "cv_source": "outputs\\notebook04\\from_scratch\\runs\\generation-0fd38c8c08684989890eddd9ac83a117\\custom_gd_mf\\cv_results.json",
+    "scope_caveat": "Native/fit/run instrumentation differs; not a controlled speed benchmark; no timing scopes added together"
+  },
+  {
+    "model": "custom_funksvd",
+    "model_file": "outputs\\notebook04\\from_scratch\\runs\\generation-0fd38c8c08684989890eddd9ac83a117\\custom_funksvd\\holdout_model\\manifest.json",
+    "serialized_inference_model_bytes": 35461144,
+    "peak_rss_bytes_sampled": 2297528320,
+    "final_fit_seconds": 109.02084620000096,
+    "training_scope": "Full pre-cutoff historical unique anchors plus1 frozen proxy per anchor",
+    "measurement_source_sha256": "de1885dcf632ea4bacdfe224483dfc613c439432b29b743d458ebc49f166aadd",
+    "cv_source": "outputs\\notebook04\\from_scratch\\runs\\generation-0fd38c8c08684989890eddd9ac83a117\\custom_funksvd\\cv_results.json",
+    "scope_caveat": "Native/fit/run instrumentation differs; not a controlled speed benchmark; no timing scopes added together"
+  }
+]

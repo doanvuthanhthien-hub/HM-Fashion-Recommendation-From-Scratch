@@ -1,0 +1,11 @@
+{
+  "eligible_actual_pairs": 37546,
+  "union_purchased_pair_hits": 3898,
+  "global_purchased_pair_hits": 852,
+  "union_pair_recall": 0.10381931497363235,
+  "global_pair_recall": 0.02269216427848506,
+  "eligible_purchased_pairs_outside_candidates": 33648,
+  "eligible_buyers_with_purchased_candidate": 3013,
+  "eligible_buyers_without_purchased_candidate": 9657,
+  "scope": "Distinct target purchased customer/article pairs among eligible customers; not buyer recall or transaction occurrence coverage"
+}

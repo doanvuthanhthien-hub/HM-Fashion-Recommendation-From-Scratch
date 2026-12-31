@@ -1,0 +1,25 @@
+# Licensed source data and generated artifacts
+/data/raw/
+/outputs/
+/demo/
+*.parquet
+*.npy
+*.npz
+*.joblib
+*.pkl
+*.zip
+*.7z
+submission*.csv
+*before_*.ipynb
+# Python / notebook caches and local credentials
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+kaggle.json
+*.pem
+*.log
+.DS_Store
+Thumbs.db

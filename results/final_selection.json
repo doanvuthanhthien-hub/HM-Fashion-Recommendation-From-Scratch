@@ -1,0 +1,8 @@
+{
+  "selected_model": "custom_histogram_gbdt",
+  "criterion": "mean eligible temporal CV MAP@12 weeks6/7/8; holdout evaluation only",
+  "best_cv_model": "custom_histogram_gbdt",
+  "best_observed_holdout_model": "custom_histogram_gbdt",
+  "independent_post_selection_estimate": false,
+  "no_hyperparameter_or_fallback_reselection": true
+}

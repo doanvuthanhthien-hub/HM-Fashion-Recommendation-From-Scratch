@@ -1,0 +1,302 @@
+{
+  "eligible": {
+    "signature": {
+      "input_sha256": "3a24f0afc484608766c55c1360dc4c4a88ad63c8a3920e9527de498cbd92353e",
+      "shape": [
+        72019,
+        7
+      ],
+      "seed": 20261113,
+      "replications": 2000,
+      "population_code": 0
+    },
+    "categories": 2021,
+    "customers": 72019,
+    "results": [
+      {
+        "model_a": "custom_gbdt",
+        "model_b": "lr",
+        "map_a": 0.01585402752421501,
+        "map_b": 0.015477366289516242,
+        "absolute_difference": 0.0003766612346987722,
+        "relative_difference": 0.024336261586954087,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          0.00014977864191948403,
+          0.0006262315695974646
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          5.2635122733218133e-05,
+          0.0007187793835322681
+        ],
+        "fraction_customers_a_better": 0.011302572932142907,
+        "fraction_customers_b_better": 0.009580805065329982,
+        "fraction_tied": 0.9791166220025271,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "custom_gbdt",
+        "model_b": "custom_ranker",
+        "map_a": 0.01585402752421501,
+        "map_b": 0.01536903068925876,
+        "absolute_difference": 0.0004849968349562522,
+        "relative_difference": 0.03155676143552833,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          0.0002765040214733191,
+          0.0006901926862842072
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          0.0002007918875021318,
+          0.0007924634577187095
+        ],
+        "fraction_customers_a_better": 0.010261181077215735,
+        "fraction_customers_b_better": 0.009039281300767853,
+        "fraction_tied": 0.9806995376220164,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "custom_ranker",
+        "model_b": "lr",
+        "map_a": 0.01536903068925876,
+        "map_b": 0.015477366289516242,
+        "absolute_difference": -0.00010833560025748007,
+        "relative_difference": -0.006999614678038752,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -0.0003532801805120492,
+          0.00014834105175851964
+        ],
+        "ci_contains_zero": true,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -0.0004624685145661473,
+          0.0002697692670736761
+        ],
+        "fraction_customers_a_better": 0.011746900123578501,
+        "fraction_customers_b_better": 0.011149835460086922,
+        "fraction_tied": 0.9771032644163345,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "gd_a",
+        "model_b": "lr",
+        "map_a": 0.0027185284818327586,
+        "map_b": 0.015477366289516242,
+        "absolute_difference": -0.012758837807683481,
+        "relative_difference": -0.8243545813298878,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -0.01345140845555274,
+          -0.012085011625197475
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -0.013697243452748739,
+          -0.011763715193708831
+        ],
+        "fraction_customers_a_better": 0.004484927588553021,
+        "fraction_customers_b_better": 0.035448978741720934,
+        "fraction_tied": 0.9600660936697261,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "svd_a",
+        "model_b": "gd_a",
+        "map_a": 0.0025314015095568273,
+        "map_b": 0.0027185284818327586,
+        "absolute_difference": -0.000187126972275931,
+        "relative_difference": -0.068833920088185,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -0.0002870338517315692,
+          -9.868107338635588e-05
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -0.00033220197588211656,
+          -5.6112954259847716e-05
+        ],
+        "fraction_customers_a_better": 0.004748746858467904,
+        "fraction_customers_b_better": 0.006442744275816104,
+        "fraction_tied": 0.988808508865716,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "svd_b",
+        "model_b": "gd_b",
+        "map_a": 0.0003116719477940128,
+        "map_b": 0.00010052288256650994,
+        "absolute_difference": 0.00021114906522750284,
+        "relative_difference": 2.1005074649326554,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          0.00014245207792939126,
+          0.00028637938150192165
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          0.00011814467532045102,
+          0.0003197210833951433
+        ],
+        "fraction_customers_a_better": 0.002804815395937183,
+        "fraction_customers_b_better": 0.0010552770796595343,
+        "fraction_tied": 0.9961399075244033,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      }
+    ],
+    "method": "Exact multinomial bootstrap over unique aligned AP tuples with multiplicities; mathematically equivalent to paired customer resampling; bounded memory",
+    "multiple_comparisons": "Nominal95% percentile intervals; additional Bonferroni percentile intervals across12 planned pair/population comparisons, exploratory not guaranteed future-period evidence"
+  },
+  "all_fallback": {
+    "signature": {
+      "input_sha256": "4d7a7f8c4fdc140558c904cedb3eca9f8e16c0d3976497815f4f5fb71e436cfc",
+      "shape": [
+        1371980,
+        7
+      ],
+      "seed": 20261113,
+      "replications": 2000,
+      "population_code": 1
+    },
+    "categories": 2208,
+    "customers": 1371980,
+    "results": [
+      {
+        "model_a": "custom_gbdt",
+        "model_b": "lr",
+        "map_a": 0.001179883623572344,
+        "map_b": 0.0011601116404080336,
+        "absolute_difference": 1.9771983164310612e-05,
+        "relative_difference": 0.017043172808227685,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          7.4013623517948535e-06,
+          3.1999670011727695e-05
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          1.0985183436422177e-06,
+          3.752926664860641e-05
+        ],
+        "fraction_customers_a_better": 0.0005933031093747723,
+        "fraction_customers_b_better": 0.0005029227831309495,
+        "fraction_tied": 0.9989037741074943,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "custom_gbdt",
+        "model_b": "custom_ranker",
+        "map_a": 0.001179883623572344,
+        "map_b": 0.0011544248070759562,
+        "absolute_difference": 2.5458816496387946e-05,
+        "relative_difference": 0.02205324793814212,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          1.4707215809674716e-05,
+          3.734271840640049e-05
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          9.757816254563086e-06,
+          4.204854577279197e-05
+        ],
+        "fraction_customers_a_better": 0.0005386375894692343,
+        "fraction_customers_b_better": 0.0004744967127800697,
+        "fraction_tied": 0.9989868656977507,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "custom_ranker",
+        "model_b": "lr",
+        "map_a": 0.0011544248070759562,
+        "map_b": 0.0011601116404080336,
+        "absolute_difference": -5.686833332077329e-06,
+        "relative_difference": -0.00490197075350193,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -1.941262241535246e-05,
+          7.261096689555261e-06
+        ],
+        "ci_contains_zero": true,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -2.5407184055573702e-05,
+          1.3404640482758466e-05
+        ],
+        "fraction_customers_a_better": 0.0006166270645344684,
+        "fraction_customers_b_better": 0.0005852854997886267,
+        "fraction_tied": 0.9987980874356769,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "gd_a",
+        "model_b": "lr",
+        "map_a": 0.0004903651863259357,
+        "map_b": 0.0011601116404080336,
+        "absolute_difference": -0.0006697464540820979,
+        "relative_difference": -0.5773120713162875,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -0.0007051177712576349,
+          -0.0006349824341683431
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -0.0007227802705102385,
+          -0.0006199551453377228
+        ],
+        "fraction_customers_a_better": 0.00023542617239318358,
+        "fraction_customers_b_better": 0.001860814297584513,
+        "fraction_tied": 0.9979037595300223,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "svd_a",
+        "model_b": "gd_a",
+        "map_a": 0.0004805423773809509,
+        "map_b": 0.0004903651863259357,
+        "absolute_difference": -9.822808944984819e-06,
+        "relative_difference": -0.020031619737490496,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          -1.5084294186671087e-05,
+          -5.118198514809254e-06
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          -1.7005303923162865e-05,
+          -3.111617526059374e-06
+        ],
+        "fraction_customers_a_better": 0.0002492747707692532,
+        "fraction_customers_b_better": 0.000338197349815595,
+        "fraction_tied": 0.9994125278794151,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      },
+      {
+        "model_a": "svd_b",
+        "model_b": "gd_b",
+        "map_a": 0.0003640226735160285,
+        "map_b": 0.0003529388789063261,
+        "absolute_difference": 1.108379460970242e-05,
+        "relative_difference": 0.03140428916204548,
+        "relative_denominator": "Model B MAP",
+        "nominal_95_percentile_ci": [
+          7.56184697250938e-06,
+          1.4825616787721825e-05
+        ],
+        "ci_contains_zero": false,
+        "bonferroni_12_comparisons_percentile_ci": [
+          6.172223248799008e-06,
+          1.6959332662834008e-05
+        ],
+        "fraction_customers_a_better": 0.0001472324669455823,
+        "fraction_customers_b_better": 5.539439350427849e-05,
+        "fraction_tied": 0.9997973731395502,
+        "interpretation": "Exploratory customer-conditional interval on one holdout; no future-period significance or causal claim"
+      }
+    ],
+    "method": "Exact multinomial bootstrap over unique aligned AP tuples with multiplicities; mathematically equivalent to paired customer resampling; bounded memory",
+    "multiple_comparisons": "Nominal95% percentile intervals; additional Bonferroni percentile intervals across12 planned pair/population comparisons, exploratory not guaranteed future-period evidence"
+  }
+}
